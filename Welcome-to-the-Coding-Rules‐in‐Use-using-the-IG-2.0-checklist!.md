@@ -1,3 +1,2 @@
-Welcome to the IG-Checklist wiki!
-
-BLABLABLA LANDING PAGE. 
+# INTRODUCTION
+Why this checklist? What is it useful for, etc. BLABLABLA -  ADD CONTEXT
