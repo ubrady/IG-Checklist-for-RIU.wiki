@@ -3,7 +3,7 @@ Why this checklist? What is it useful for, etc. BLABLABLA -  ADD CONTEXT
 
 # Step 1: Pre-coding
 ### 1. Have you defined your research question(s)? 
-YES
+[YES](url)
 NO
 * If not here are some questions that researchers engaging the IG frequently ask:
 * Are you trying to engage in a comparative institutional analysis?
