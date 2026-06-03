@@ -3,8 +3,8 @@ Why this checklist? What is it useful for, etc. BLABLABLA -  ADD CONTEXT
 
 # Step 1: Pre-coding
 ### 1. Have you defined your research question(s)? 
-[YES](url)
-NO
+[YES](https://github.com/ubrady/IG-Checklist/wiki/STEP-2:-IDENTIFY-INSTITUTIONAL-STATEMENTS)
+
 * If not here are some questions that researchers engaging the IG frequently ask:
 * Are you trying to engage in a comparative institutional analysis?
 * 1. Are you trying to compare/describe rules-in-form with rules-in-use?
