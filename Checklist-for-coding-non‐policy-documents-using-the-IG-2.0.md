@@ -1,6 +1,3 @@
-# INTRODUCTION
-Why this checklist? What is it useful for, etc. BLABLABLA -  ADD CONTEXT
-
 # Step 1: Pre-coding
 ### 1. Have you defined your research question(s)? 
 [YES](https://github.com/ubrady/IG-Checklist/wiki/STEP-2:-IDENTIFY-INSTITUTIONAL-STATEMENTS)
