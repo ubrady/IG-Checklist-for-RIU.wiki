@@ -1,0 +1,6 @@
+Review the text and discard non-institutional statements (e.g., questions, headings, subheadings, etc.
+2B: Review the text and identify all Attributes/Constituted Entities, Aims/Constitutive Functions - this will aid in the identification of atomic institutional statements. Atomic statement include “only one of each necessary and (where applicable) optional [syntax elements] with no further decomposition into nested institutional statements.
+2C: Create a list of those Attributes/Constituted Entities, Aims/Constitutive Functions
+2D: Assign "labels" to create a uniform terminology for synonymous terms (e.g., the label "Parties" is assigned to any references to "member states", "COP", "Governments", etc., in international treaty forum
+2E: Group similar coded statements together based on their rule typology (e.g., payoff rules, aggregation rules) or by their contribution to a particular decision-making context (e.g., monitoring, compliance), or by any other important context (e.g., design principles, stages of the policy process, etc.)
+2F: Consider creating a classification of key contexts useful for semantic annotations. For example, any statements outlining the decision-making authority of an actor could be semantically annotated as "authority".
