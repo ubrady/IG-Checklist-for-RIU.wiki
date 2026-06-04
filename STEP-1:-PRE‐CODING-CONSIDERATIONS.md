@@ -21,7 +21,7 @@ Research methods that have used the IG include:
 * Network analysis
 
 ### Determine that the IG 2.0 is useful to measure core concepts needed to answer the research question
-* Determine levels of expressiveness
+* Determine the [IG level of expressiveness](https://github.com/ubrady/IG-Checklist/wiki/Levels-of-Expressiveness) necessary for your particular research project
 * Think about how to engage IG Logico to support annotations of institutional content
 
 ### Determine the types of data that need to be collected
