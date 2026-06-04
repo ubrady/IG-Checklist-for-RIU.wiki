@@ -25,7 +25,17 @@ Research methods that have used the IG include:
 * Think about how to engage IG Logico to support annotations of institutional content
 
 ### Determine the types of data that need to be collected
-Primary data: Interviews, surveys, ethnographic observations. 
+* Primary data
+    * Interviews
+    * Surveys
+    * Ethnographic observations
+
 If primary data, consider these additional steps 
-Secondary data: Oral histories or other publicly available transcripts, testimonies, court proceedings, social media postings. 
+
+* Secondary data
+   * Oral histories or other publicly available transcripts
+   * Testimonies
+   * Court proceedings
+   * Social media postings
+
 If secondary data, consider these additional steps
