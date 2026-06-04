@@ -19,9 +19,4 @@ There are many resources available on how to build a project-specific codebook. 
 Once the above tasks have been completed for the pilot document, make sure to update the project-specific codebook with any new coding guidance
 Then repeat Steps 2 and 3 for all documents.
 
-Once all institutional statements have been identified, then conduct the following across all documents:  
-- [ ] Assess the [consistency](https://github.com/ubrady/IG-Checklist/wiki/Consistency-measurement) of statements at the institutional statement level
-
-in each transcript/text, such instances should be consolidated into comprehensive institutional statements.: In the final institutional statement generation process, 
-Steps 3B-3C should be conducted within texts/transcripts
-Steps 3Ca-3Cc should be conducted within texts/transcripts and across all texts/transcripts
+==> See STEP 4 for component-level and statement-level annotations.
