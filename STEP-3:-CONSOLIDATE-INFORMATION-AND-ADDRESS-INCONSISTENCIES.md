@@ -20,9 +20,7 @@ Once the above tasks have been completed for the pilot document, make sure to up
 Then repeat Steps 2 and 3 for all documents.
 
 Once all institutional statements have been identified, then conduct the following across all documents:  
-- [ ] Assess the consistency of statements at the institutional statement level.
-Consistency measured by the frequency of occurrence (freq) of each statement. (freq) indicates the number of actors who mentioned a particular institutional statement, serving as a measure of the consistency regarding the existence of a given rule.
-3Db: Consistency measured by the weight (w) assigned to each respondent indicating a respondent’s truthfulness. (w) can be based on objective measures (actor's role or socio-demographic characteristics, like age or gender) and/or subjective measures (based on the quality of their responses, uncertainty in their answers (e.g., vague language, hesitations), internal inconsistency (e.g., if details shared during an interview change during the course of the interview), the respondent’s interest in the researcher, and/or the respondent's behavior during the interview)
+- [ ] Assess the [consistency](https://github.com/ubrady/IG-Checklist/wiki/Consistency-measurement) of statements at the institutional statement level
 
 in each transcript/text, such instances should be consolidated into comprehensive institutional statements.: In the final institutional statement generation process, 
 Steps 3B-3C should be conducted within texts/transcripts
