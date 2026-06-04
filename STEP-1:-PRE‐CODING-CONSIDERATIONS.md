@@ -30,7 +30,7 @@ Research methods that have used the IG include:
     * Surveys
     * Ethnographic observations
 
-If primary data, consider these additional steps 
+If primary data, consider these [additional steps](https://github.com/ubrady/IG-Checklist/wiki/Primary-data:-Additional-considerations)
 
 * Secondary data
    * Oral histories or other publicly available transcripts
