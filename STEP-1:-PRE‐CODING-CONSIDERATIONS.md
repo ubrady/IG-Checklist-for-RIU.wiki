@@ -38,4 +38,4 @@ If primary data, consider these [additional steps](https://github.com/ubrady/IG-
    * Court proceedings
    * Social media postings
 
-If secondary data, consider these additional steps
+If secondary data, consider these [additional steps](https://github.com/ubrady/IG-Checklist/wiki/Secondary-data:-Additional-considerations)
