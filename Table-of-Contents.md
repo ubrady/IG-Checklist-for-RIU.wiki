@@ -7,6 +7,11 @@
 * [STEP 5: Calculate intercoder reliability](https://github.com/ubrady/IG-Checklist/wiki/STEP-5:-INTERCODER-RELIABILITY-TESTING)
 * [STEP 6: Conduct analysis](https://github.com/ubrady/Institutional-Grammar-Checklist-for-RIU/wiki)
 
+# Sample coding
+* [Interview transcripts](https://github.com/ubrady/Institutional-Grammar-Checklist-for-RIU/wiki/Sample-coding:-Interview-transcript)
+* [Social media](https://github.com/ubrady/Institutional-Grammar-Checklist-for-RIU/wiki/Sample-coding:-Social-media)
+* [Non-Policy documents](https://github.com/ubrady/Institutional-Grammar-Checklist-for-RIU/wiki/Sample-coding:-Non%E2%80%90Policy-Document)
+
 # Related content
 * [Definitions](https://github.com/ubrady/IG-Checklist/wiki/Definitions)
 * [Primary data](https://github.com/ubrady/IG-Checklist/wiki/Primary-data:-Additional-considerations)
