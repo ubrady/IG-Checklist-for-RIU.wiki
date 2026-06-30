@@ -21,7 +21,7 @@
 ### What concepts are you trying to measure? 
 The IG has been used to measure a variety of concepts, including institutional stringency, policy complexity, institutional robustness, etc. Please see the [Institutional Grammar Research Initiative website](https://institutionalgrammar.org/resources/published-research/) for inspiration on extant IG studies. 
 
-### Once you've identified your research question(s) and concepts to measure, the next step is to:
+### 2. Once you've identified your research question(s) and concepts to measure, the next step is to:
 Select the appropriate research method and data source
 
 Research methods that have used the IG include:
