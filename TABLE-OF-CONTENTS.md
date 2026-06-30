@@ -26,14 +26,7 @@
 * Frantz, C., & Siddiki, S. (2022). Institutional Grammar: Foundations and Applications for Institutional Analysis. Palgrave Macmillan. [Link to publication](https://link.springer.com/book/10.1007/978-3-030-86372-2)
 * Crawford, S. E. S., & Ostrom, E. (1995). A Grammar of Institutions. The American Political Science Review, 89(3), 582-600. [Link to publication](https://www.jstor.org/stable/2082975)
 
-# Acknowledgments
-This Rules-in-Use Checklist Wiki was created by [Ute Brady, Arizona State University](https://search.asu.edu/profile/1431130) in collaboration with Institutional Grammar Research Initiative's Rules-in-Use Working Group members:
-
-* [Irene Pérez Ibarra, Universidad Zaragoza](https://socialecologicalagrolab.com/miembros/irene-perez-ibarra/)
-* [Alicia Tenza Peral, Universidad Zaragoza](https://dcamn.unizar.es/personal/alicia-tenza-peral)
-* [Ismael Lare David, Universidad Zaragoza](https://dcamn.unizar.es/personal/ismael-lare-david)
-* Dan Detzi [NEED LINK]
-* [Christopher Frantz, Norwegian University of Science and Technology](https://www.ntnu.edu/employees/chrifran)
+# [Acknowledgments](https://github.com/ubrady/Institutional-Grammar-Checklist-for-RIU/wiki/Acknowledgments)
 
 
 
