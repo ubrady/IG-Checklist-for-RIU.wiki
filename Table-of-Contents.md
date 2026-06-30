@@ -5,7 +5,7 @@
 * [STEP 3: Consolidate information, address inconsistencies, and generate institutional statements](https://github.com/ubrady/IG-Checklist/wiki/STEP-3:-CONSOLIDATE-INFORMATION-AND-ADDRESS-INCONSISTENCIES)
 * [STEP 4: Code institutional statements using the IG 2.0](https://github.com/ubrady/IG-Checklist/wiki/STEP-4:-IG-LOGICO-&-ANNOTATIONS)
 * [STEP 5: Calculate intercoder reliability](https://github.com/ubrady/IG-Checklist/wiki/STEP-5:-INTERCODER-RELIABILITY-TESTING)
-* STEP 6: Conduct analysis [NEED TO ADD LINK ONCE PAGE CREATED]
+* [STEP 6: Conduct analysis](https://github.com/ubrady/Institutional-Grammar-Checklist-for-RIU/wiki)
 
 # Related content
 * [Definitions](https://github.com/ubrady/IG-Checklist/wiki/Definitions)
