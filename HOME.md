@@ -1,3 +1,5 @@
+# **TABLE OF CONTENTS**
+
 # [Welcome](https://github.com/ubrady/IG-Checklist/wiki)
 # Checklist
 * [STEP 1: How to get started (pre-coding considerations)](https://github.com/ubrady/IG-Checklist/wiki/STEP-1:-PRE%E2%80%90CODING-CONSIDERATIONS)
