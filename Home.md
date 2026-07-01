@@ -1,6 +1,6 @@
-## Welcome to the Rules-in-Use Institutional Grammar (IG) Checklist Wiki!
+## Welcome to the IG Checklist for RIU Wiki!
 
-This is the companion checklist to the IJC publication "People still don't speak in institutional statements" [ADD LINK]. Here is where you will find detailed instructions and examples on how to apply the Institutional Grammar (IG) to your non-policy documents. 
+This is the companion checklist to the IJC publication "People still don't speak in institutional statements" [ADD LINK]. Here is where you will find detailed instructions and examples on how to apply the Institutional Grammar (IG) to your non-policy documents and explore rules-in-use (RIU). 
 
 More than thirty years after the conceptual development of the IG by Crawford and Ostrom in 1995, the refinements to the IG syntax and the addition of levels of expressiveness represented in the IG 2.0 now offer the opportunity to move away from descriptive analyses of institutional design features toward more systematic analysis of how institutional structure relates to behavior, compliance, and governance outcomes. 
 
