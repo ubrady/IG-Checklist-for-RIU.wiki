@@ -1,1 +1,0 @@
-Say something about IG Logico annotations here. 
