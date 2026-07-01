@@ -1,1 +1,6 @@
-blablabla
+Once coding is complete, the next stage is to select an appropriate analytical approach to generate results that address the research question and test the initial hypotheses. 
+
+There are various ways IG-coded data can be analyzed, including at the level of individual institutional statements, actors, interactions, or governance systems, or aggregated according to syntactic elements, actor categories, temporal periods, or institutional arenas. 
+
+Analyses may range from relatively simple procedures such as recording the frequency of certain syntactic elements, or assessing the stringency of required, permitted, and prohibited actions based on Deontic values, to more advanced techniques including regression models and other statistical analyses. [Frantz and Siddiki (2022, pp. 277-361)](Frantz, C. K., & Siddiki, S. (2022). Institutional Grammar: Foundations and Applications for Institutional Analysis. Springer International Publishing. https://doi.org/10.1007/978-3-030-86372-2
+) provide an overview of common approaches for analyzing IG-coded data, including network analysis, institutional modeling, and chaining transformation rules, all of which can be applied to IG-coded data of any kind. 
