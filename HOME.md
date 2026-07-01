@@ -18,7 +18,7 @@
 * [Definitions](https://github.com/ubrady/IG-Checklist/wiki/Definitions)
 * [Primary data](https://github.com/ubrady/IG-Checklist/wiki/Primary-data:-Additional-considerations)
 * [Secondary data](https://github.com/ubrady/IG-Checklist/wiki/Secondary-data:-Additional-considerations)
-* [IG Logico and annotations](https://github.com/ubrady/IG-Checklist/wiki/IG-Logico-annotations)
+* [IG Logico: Semantic and reference annotations](https://github.com/ubrady/IG-Checklist-for-RIU/wiki/IG-Logico:-Semantic-and-reference-annotations)
 * [Levels of expressiveness](https://github.com/ubrady/IG-Checklist/wiki/Levels-of-Expressiveness)
 * [Consistency measurements](https://github.com/ubrady/IG-Checklist/wiki/Consistency-measurement)
 
