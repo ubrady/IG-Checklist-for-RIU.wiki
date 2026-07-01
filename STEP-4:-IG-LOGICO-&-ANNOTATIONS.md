@@ -17,6 +17,6 @@ Using IG Logico annotations, in STEP 4, we recommend conducting one or more of t
 - [ ] Consider utilizing the "Or Else" component to capture emotional consequences associated with rule (non-)compliance, in addition to the tangible or automatic consequences typically found in formal rules.
 
  
-Annotations outlined in the Steps above can be applied at the statement and component levels. See [IG Logico: Semantic and reference annotations](https://github.com/ubrady/IG-Checklist-for-RIU/wiki/IG-Logico:-Semantic-and-reference-annotations)annotation table for more detailed statement/component level guidance. 
+Annotations outlined in the Steps above can be applied at the statement and component levels. See [IG Logico: Semantic and reference annotations](https://github.com/ubrady/IG-Checklist-for-RIU/wiki/IG-Logico:-Semantic-and-reference-annotations)for more detailed statement/component level guidance. 
 
 
