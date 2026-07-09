@@ -21,6 +21,7 @@
 * [IG Logico: Semantic and reference annotations](https://github.com/ubrady/IG-Checklist-for-RIU/wiki/IG-Logico:-Semantic-and-reference-annotations)
 * [Levels of expressiveness](https://github.com/ubrady/IG-Checklist/wiki/Levels-of-Expressiveness)
 * [Consistency measurements](https://github.com/ubrady/IG-Checklist/wiki/Consistency-measurement)
+* [Guidance on creating and maintaining a project-specific codebook](https://github.com/ubrady/IG-Checklist-for-RIU/wiki/Some-guidance-on-creating-and-maintining-a-project%E2%80%90specific-codebook)
 
 # Background materials
 * Intro to IG: A primer for novices [ADD FIGSHARE LINK]
