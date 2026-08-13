@@ -1,4 +1,4 @@
-# EXAMPLE 1: HOLIDAY TRADITIONS
+# HOLIDAY TRADITIONS <a name="rn-01" href="#fn-01"><sup> 1</sup></a>
 
 ## [Step 1: Pre-coding considerations](https://github.com/ubrady/IG-Checklist-for-RIU/wiki/STEP-1:-PRE%E2%80%90CODING-CONSIDERATIONS)
 
@@ -49,3 +49,8 @@ _These are the classics for Christmas Eve. For the appetizer we take some cold m
 - [ ] Group similar coded statements together based on their rule typology (e.g., payoff rules, aggregation rules) or by their contribution to a particular decision-making context (e.g., monitoring, compliance), or by any other important context (e.g., design principles, stages of the policy process, etc.)
 
 - [ ] Consider creating a taxonomy or classification of key contexts useful for semantic annotations. For example, any statements outlining the decision-making authority of an actor could be semantically annotated as "authority".
+
+
+> [!FOOTNOTES]
+
+> <a name="fn-01" href="#rn-01"><sup> 1</sup></a> The interview excerpts utilized in this sample coding were based on IRB-exempt, non-research-based conversations with individuals designed to generate information that can help populate the sample section of this Wiki. The conversations did not involve vulnerable populations, and no sensitive topics or other information were discussed that could put participants at risk. <a href="#rn-01"></a>
