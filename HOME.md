@@ -10,7 +10,7 @@
 * [STEP 6: Conduct analysis](https://github.com/ubrady/Institutional-Grammar-Checklist-for-RIU/wiki)
 
 # Sample coding
-* [Interview transcripts](https://github.com/ubrady/Institutional-Grammar-Checklist-for-RIU/wiki/Sample-coding:-Interview-transcript)
+* [Interview transcripts (Holiday traditions)](https://github.com/ubrady/IG-Checklist-for-RIU/wiki/Sample-coding:-Interview-transcript-(Holiday-traditions)
 * [Social media](https://github.com/ubrady/Institutional-Grammar-Checklist-for-RIU/wiki/Sample-coding:-Social-media)
 * [Non-Policy documents](https://github.com/ubrady/Institutional-Grammar-Checklist-for-RIU/wiki/Sample-coding:-Non%E2%80%90Policy-Document)
 
