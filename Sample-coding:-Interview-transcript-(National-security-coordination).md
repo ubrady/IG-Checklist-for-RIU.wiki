@@ -8,10 +8,10 @@
 **Research question:**
 
 **Concepts to measure:**
-Stringency of traditions (Deontic), gender roles and authority (interaction among Attribute and Deontic)
+Frequency and strength of interactions (Attribute/Direct Object), rule types (aIm/Function)
 
 **IG Level of Expressiveness:**
-Core with Logico overlay
+Core with Extended 
 
 **Data collection:**
 Secondary data
