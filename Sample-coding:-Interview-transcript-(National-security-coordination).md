@@ -6,7 +6,6 @@
 ## [Step 1: Pre-coding considerations](https://github.com/ubrady/IG-Checklist-for-RIU/wiki/STEP-1:-PRE%E2%80%90CODING-CONSIDERATIONS)
 
 **Research question:**
-How do holiday traditions vary across Spanish-speaking countries?
 
 **Concepts to measure:**
 Stringency of traditions (Deontic), gender roles and authority (interaction among Attribute and Deontic)
@@ -15,11 +14,11 @@ Stringency of traditions (Deontic), gender roles and authority (interaction amon
 Core with Logico overlay
 
 **Data collection:**
-Primary data
-Semi-structured interviews
+Secondary data
+Third-party, semi-structured interviews
 
 **Data analysis:**
-Statistical analysis, frequency counts
+Network analysis, rule type counts, interactions between positions and linked action situations.
 
 
 ## [Step 2: Identify Institutional Statements](https://github.com/ubrady/IG-Checklist-for-RIU/wiki/STEP-2:-IDENTIFY-INSTITUTIONAL-STATEMENTS)
