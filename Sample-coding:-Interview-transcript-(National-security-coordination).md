@@ -1,7 +1,7 @@
 # NATIONAL SECURITY COORDINATION <a name="rn-01" href="#fn-01"><sup> 1</sup></a>
 
 
-## More information coming soon. This will be an example of a third-party interview...
+## More information coming soon. This will be an example of a third-party interview concerning national security coordination during the War in Afghanistan.
 
 
 
