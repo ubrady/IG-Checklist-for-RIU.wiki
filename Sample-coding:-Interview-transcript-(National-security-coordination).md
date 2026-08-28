@@ -35,13 +35,13 @@ Network analysis, rule type counts, interactions between positions and linked ac
 
 **- [ ] Identify all segments of text containing information relevant to answering the research question(s)**
 
->~~_DOD went to the National Guard units and looked within them for agricultural experts, forming Agribusiness Development Teams [ADTs]_~~
+>_DOD went to the National Guard units and looked within them for agricultural experts, forming Agribusiness Development Teams [ADTs]_
 
->~~_These teams [ADTs] were activated and deployed for their agricultural expertise._~~
+>_These teams [ADTs] were activated and deployed for their agricultural expertise._
 
->~~_They [ADTs] were under OSD order and deployed like any other unit._~~
+>_They [ADTs] were under OSD order and deployed like any other unit._
 
->~~_Their [ADTs] job was to work with farmers and Ministers of Agriculture regarding irrigation and livestock._~~
+>_Their [ADTs] job was to work with farmers and Ministers of Agriculture regarding irrigation and livestock._
 
 
 
