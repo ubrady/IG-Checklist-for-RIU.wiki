@@ -31,7 +31,7 @@ Network analysis, rule type counts, interactions between positions and linked ac
 
 >_XINT: Discuss Interagency Planning and Coordination_
 
->_LL-01 10272014: There was a degree of frustration in the Pentagon that we didn't get more agricultural experts in Afghanistan. DOD went to the National Guard units and looked within them for agricultural experts, forming Agribusiness Development Teams(?) These teams were-activated and deployed for their agricultural expertise. These were Guard members who, in their civilian life, were agricultural experts. They were under OSD order and deployed like any other unit. Their job was to work with farmers and Ministers of Agriculture regarding irrigation and livestock. They usually did this on a district level._
+>_LL-01 10272014: There was a degree of frustration in the Pentagon that we didn't get more agricultural experts in Afghanistan. DOD went to the National Guard units and looked within them for agricultural experts, forming Agribusiness Development Teams. These teams were-activated and deployed for their agricultural expertise. These were Guard members who, in their civilian life, were agricultural experts. They were under OSD order and deployed like any other unit. Their job was to work with farmers and Ministers of Agriculture regarding irrigation and livestock. They usually did this on a district level._
 
 
 
