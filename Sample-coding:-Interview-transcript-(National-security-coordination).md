@@ -6,6 +6,7 @@
 ## [Step 1: Pre-coding considerations](https://github.com/ubrady/IG-Checklist-for-RIU/wiki/STEP-1:-PRE%E2%80%90CODING-CONSIDERATIONS)
 
 **Research question:**
+How do the interactions between bureaucratic organizations shape strategic decision-making during counterinsurgencies?
 
 **Concepts to measure:**
 Frequency and strength of interactions (Attribute/Direct Object), rule types (aIm/Function)
