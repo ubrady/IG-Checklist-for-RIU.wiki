@@ -1,6 +1,6 @@
 # **TABLE OF CONTENTS**
 
-# [Welcome to the IG 2.0 Protocol for Coding Non-Policy Data](https://github.com/ubrady/IG-Checklist/wiki)
+# [Welcome to the IG 2.0 Protocol for Coding Non-Policy Data Checklist](https://github.com/ubrady/IG-Checklist/wiki)
 # Checklist
 * [STEP 1: How to get started (pre-coding considerations)](https://github.com/ubrady/IG-Checklist/wiki/STEP-1:-PRE%E2%80%90CODING-CONSIDERATIONS)
 * [STEP 2: Identify institutional statements in non-policies](https://github.com/ubrady/IG-Checklist/wiki/STEP-2:-IDENTIFY-INSTITUTIONAL-STATEMENTS)
