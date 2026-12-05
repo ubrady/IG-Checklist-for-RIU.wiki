@@ -1,6 +1,6 @@
 # **TABLE OF CONTENTS**
 
-# [Welcome to the IG 2.0 Protocol for Coding Non-Policy Data Checklist](https://github.com/ubrady/IG-Checklist/wiki)
+# [Welcome to the Checklist for coding non-policy data using the Institutional Grammar (IG) 2.0](https://github.com/ubrady/IG-Checklist/wiki)
 # README
 * [STEP 0: How to use this checklist](https://github.com/ubrady/IG-Checklist-for-RIU/wiki/STEP-0:-HOW-TO-USE-THIS-CHECKLIST)
 # Checklist
