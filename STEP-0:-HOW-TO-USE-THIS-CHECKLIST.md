@@ -1,0 +1,7 @@
+Welcome to the Checklist for Applying the IG 2.0 to Rules-in-Use! 
+
+As its name implies, this is a complimentary checklist to help you implement the IG 2.0 Coding Protocol for Non-Policy Data to your own project. The checklist is set up to outline the coding process in [[six steps|https://github.com/ubrady/IG-Checklist-for-RIU/wiki#checklist)]], which follows and expands on the information provided in our paper published in the [_International Journal of the Commons_](https://doi.org/10.5334/ijc.1676). This is followed by a [[section|https://github.com/ubrady/IG-Checklist-for-RIU/wiki#sample-coding]] that provides sample applications of the Coding Protocol in various contexts. Finally, we provide [[information on key definitions and contexts|https://github.com/ubrady/IG-Checklist-for-RIU/wiki#related-content]], as well as links to [[background materials|https://github.com/ubrady/IG-Checklist-for-RIU/wiki#background-materials]] and an [[acknowledgement page|https://github.com/ubrady/IG-Checklist-for-RIU/wiki#acknowledgments]]. 
+
+Note: Although most sections are fully developed, others are works in progress. Your feedback and contributions (e.g., application examples) are welcome and will enhance the value of this Checklist.
+
+If you have any questions, please contact Ute Brady at ute.brady@asu.edu. 
