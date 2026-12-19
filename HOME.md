@@ -27,8 +27,8 @@
 * [Guidance on creating and maintaining a project-specific codebook](https://github.com/ubrady/IG-Checklist-for-RIU/wiki/Some-guidance-on-creating-and-maintining-a-project%E2%80%90specific-codebook)
 
 # Background materials
-* Intro to IG: A primer for novices [ADD LINK to document on IGRI website]
-* _People still don't talk in institutional statement but now we can translate_ [Link to publication](https://doi.org/10.5334/ijc.1676)
+* [_Introduction to the Institutional Grammar: A primer_](https://doi.org/10.6084/m9.figshare.35441881)
+* _People still don't talk in institutional statements but now we can translate_ [Link to publication](https://doi.org/10.5334/ijc.1676)
 * Frantz, C., & Siddiki, S. (2022). Institutional Grammar: Foundations and Applications for Institutional Analysis. Palgrave Macmillan. [Link to publication](https://link.springer.com/book/10.1007/978-3-030-86372-2)
 * Crawford, S. E. S., & Ostrom, E. (1995). A Grammar of Institutions. The American Political Science Review, 89(3), 582-600. [Link to publication](https://www.jstor.org/stable/2082975)
 
