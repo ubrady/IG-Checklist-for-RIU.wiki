@@ -27,7 +27,7 @@
 * [Guidance on creating and maintaining a project-specific codebook](https://github.com/ubrady/IG-Checklist-for-RIU/wiki/Some-guidance-on-creating-and-maintining-a-project%E2%80%90specific-codebook)
 
 # Background materials
-* Brady, U.; Detzi, D.W. (2026). Introduction to the Institutional Grammar: A primer. figshare. Journal contribution. [Link to publication](https://doi.org/10.6084/m9.figshare.35441881)
+* Brady, U., Detzi, D.W. (2026). Introduction to the Institutional Grammar: A primer. figshare. Journal contribution. [Link to publication](https://doi.org/10.6084/m9.figshare.35441881)
 * Pérez-Ibarra, I., Brady, U., Tenza-Peral, A., Detzi, D. W., Lare-David, I., & Frantz, C. K. (2026). People Still Don’t Talk in Institutional Statements but Now We Can Translate: An IG 2.0 Protocol for Coding Non-Policy Data. _International Journal of the Commons_, 20(1), 682–698. [Link to publication](https://doi.org/10.5334/ijc.1676)
 * Frantz, C., & Siddiki, S. (2022). Institutional Grammar: Foundations and Applications for Institutional Analysis. Palgrave Macmillan. [Link to publication](https://link.springer.com/book/10.1007/978-3-030-86372-2)
 * Crawford, S. E. S., & Ostrom, E. (1995). A Grammar of Institutions. The American Political Science Review, 89(3), 582-600. [Link to publication](https://www.jstor.org/stable/2082975)
